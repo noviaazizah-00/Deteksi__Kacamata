@@ -1,0 +1,14 @@
+train: train/images
+val: valid/images
+test: test/images
+
+
+nc: 1
+names: ['glasses']
+
+roboflow:
+  workspace: novia-nur-azizah-s-workspace
+  project: deteksi-kacamata-wq9am
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/novia-nur-azizah-s-workspace/deteksi-kacamata-wq9am/dataset/1
